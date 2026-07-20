@@ -1,13 +1,11 @@
 # california_housing_prediction
 The objective of this project is to predict California housing prices using various machine learning regression algorithms. Multiple models are trained and compared based on Mean Squared Error and R² Score to determine the best-performing algorithm.
 
-# 🏠 California Housing Price Prediction
 
-A machine learning regression project that predicts California housing prices using multiple supervised learning algorithms. The project compares the performance of different regression models and identifies the best-performing model based on evaluation metrics.
 
 ---
 
-## 📖 Overview
+## Overview
 
 This project demonstrates a complete machine learning workflow using the California Housing dataset.
 
@@ -26,7 +24,7 @@ The objective is to determine which regression algorithm provides the most accur
 
 ---
 
-## 📂 Dataset
+##  Dataset
 
 **Dataset:** California Housing Dataset
 
@@ -48,7 +46,7 @@ The objective is to determine which regression algorithm provides the most accur
 
 ---
 
-## ⚙️ Technologies Used
+##  Technologies Used
 
 - Python 3
 - Google Colab
@@ -58,7 +56,7 @@ The objective is to determine which regression algorithm provides the most accur
 
 ---
 
-## 🧠 Machine Learning Models
+## Machine Learning Models
 
 The following regression models were implemented and compared:
 
@@ -70,7 +68,7 @@ The following regression models were implemented and compared:
 
 ---
 
-## 🔧 Data Preprocessing
+##  Data Preprocessing
 
 The preprocessing pipeline includes:
 
@@ -82,7 +80,7 @@ The preprocessing pipeline includes:
 
 ---
 
-## 📊 Model Performance
+## Model Performance
 
 | Model | MSE | R² Score |
 |-------|------------:|---------:|
@@ -94,7 +92,7 @@ The preprocessing pipeline includes:
 
 ---
 
-## 🎯 Hyperparameter Tuning
+## Hyperparameter Tuning
 
 GridSearchCV was used to optimize the K-Nearest Neighbors model.
 
@@ -116,7 +114,7 @@ GridSearchCV was used to optimize the K-Nearest Neighbors model.
 
 ---
 
-## 🏆 Best Performing Model
+##  Best Performing Model
 
 **Random Forest Regressor**
 
@@ -127,7 +125,7 @@ This model produced the most accurate predictions among all evaluated algorithms
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 1. Clone this repository
 
@@ -143,7 +141,7 @@ git clone https://github.com/yourusername/california-house-price-prediction.git
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 California-House-Price-Prediction/
@@ -156,7 +154,7 @@ California-House-Price-Prediction/
 
 ---
 
-## 📚 Machine Learning Concepts Demonstrated
+##  Machine Learning Concepts Demonstrated
 
 - Data Cleaning
 - Missing Value Imputation
@@ -172,7 +170,7 @@ California-House-Price-Prediction/
 
 ---
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 - Add XGBoost and LightGBM
 - Perform Feature Importance Analysis
@@ -183,7 +181,7 @@ California-House-Price-Prediction/
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 Piyush Mishra
 Electronics & Communication Engineering Student
